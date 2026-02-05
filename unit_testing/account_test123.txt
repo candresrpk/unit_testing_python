@@ -1,0 +1,15 @@
+Account created with balance: 500
+Account created with balance: 500
+Account created with balance: 500
+Test transaction
+Account created with balance: 500
+Account created with balance: 500
+Account created with balance: 500
+Account created with balance: 500
+Test transaction
+Account created with balance: 500
+Account created with balance: 500
+Account created with balance: 500
+Account created with balance: 500
+Test transaction
+Account created with balance: 500

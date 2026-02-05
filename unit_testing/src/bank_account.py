@@ -1,6 +1,14 @@
 class BankAccount:
-    def __init__(self, balance):
+    def __init__(self, balance, account_id):
         self.balance = balance
+        self.log_file = f'account_{account_id}.txt'
+        self._log_transaction('Account created with balance: ' + str(balance))
+    
+    
+    def _log_transaction(self, message):
+        if self.log_file:
+            with open(self.log_file, 'a') as f:
+                f.write(f"{message}\n")
         
         
     def deposit(self, amount):
